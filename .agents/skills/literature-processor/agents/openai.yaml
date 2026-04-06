@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Processor"
+  short_description: "Process PDF papers into structured literature notes."
+  default_prompt: "Use $literature-processor to process new PDFs under literature/pdfs and update notes in literature/notes."
